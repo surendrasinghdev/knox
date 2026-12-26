@@ -10,5 +10,6 @@ Next.js (static export) + Tailwind CSS + TypeScript. Always use the latest stabl
 - Selects never use the browser arrow: use `Field select`, which keeps space to the right of the chevron.
 - Form fields, contact details and social links carry icons. Social links are icons, not text lists.
 - Services opens a mega menu on desktop: simple, good looking, never a plain dropdown list.
+- Links to other sites (social icons, maps, review sites) open in a new tab.
 - Header always has a quote button next to the phone number, and a sticky estimate button stays on screen.
 - Footer ends with "Developed by Surendra" on the right, with no gap below it.

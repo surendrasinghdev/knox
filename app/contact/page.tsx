@@ -24,7 +24,7 @@ export default function Page() {
             <p className="mt-4 text-[1.3rem]/normal font-semibold">Estimates are quick, free and very competitive.</p>
             <ul className="mt-9 grid gap-5">
               {ways.map(([Icon, t, v, href]) => (
-                <li key={t}><a href={href} className="group flex items-center gap-4">
+                <li key={t}><a href={href} {...(href.startsWith("http") && { target: "_blank", rel: "noopener" })} className="group flex items-center gap-4">
                   <span className="grid size-14 shrink-0 place-items-center rounded-lg bg-ink"><Icon aria-hidden className="size-6" /></span>
                   <span className="min-w-0 leading-snug"><span className="block text-lg font-semibold">{t}</span><b className="block break-words text-[clamp(1.15rem,1.7vw,1.4rem)] font-bold group-hover:underline">{v}</b></span>
                 </a></li>

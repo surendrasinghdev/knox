@@ -21,9 +21,9 @@ export default function Page() {
           ))}
         </div>
         <p className="mt-8 flex flex-wrap gap-3">
-          <a className={btn("line")} href={MAPS_URL}>Google<Arrow /></a>
-          <a className={btn("line")} href="https://www.facebook.com/pg/knoxhomeremodeling/reviews/">Facebook<Arrow /></a>
-          <a className={btn("line")} href="https://www.yelp.com/biz/-HwO19LjEBRReJhj4TDUrg">Yelp<Arrow /></a>
+          <a className={btn("line")} target="_blank" rel="noopener" href={MAPS_URL}>Google<Arrow /></a>
+          <a className={btn("line")} target="_blank" rel="noopener" href="https://www.facebook.com/pg/knoxhomeremodeling/reviews/">Facebook<Arrow /></a>
+          <a className={btn("line")} target="_blank" rel="noopener" href="https://www.yelp.com/biz/-HwO19LjEBRReJhj4TDUrg">Yelp<Arrow /></a>
         </p>
       </section>
       <EstimateSection />

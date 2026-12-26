@@ -20,12 +20,12 @@ export function Footer() {
           <div><h3 className="mb-2.5 text-xl text-white">Contact</h3>
             <a href={TEL} className={link}><Phone aria-hidden className={icon} />{PHONE}</a>
             <a href={`mailto:${EMAIL}`} className={`${link} text-base`}><Mail aria-hidden className={icon} />{EMAIL}</a>
-            <a href={MAPS_URL} className={link}><MapPin aria-hidden className={icon} />Knoxville, TN</a>
+            <a href={MAPS_URL} target="_blank" rel="noopener" className={link}><MapPin aria-hidden className={icon} />Knoxville, TN</a>
             <a href="#estimate" className={link}><FileText aria-hidden className={icon} />Request an estimate</a>
           </div>
           <div>
             <iframe src={MAP_EMBED} title="Map: Knox Home Remodeling, Knoxville, TN" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="h-[230px] w-full rounded-xl border-0 bg-[#39383b]" />
-            <a href={MAPS_URL} className="mt-2.5 flex w-fit items-center gap-1 text-base hover:text-org">Open in Google Maps<ArrowUpRight aria-hidden className="size-4" /></a>
+            <a href={MAPS_URL} target="_blank" rel="noopener" className="mt-2.5 flex w-fit items-center gap-1 text-base hover:text-org">Open in Google Maps<ArrowUpRight aria-hidden className="size-4" /></a>
           </div>
         </div>
         <div className="wrap mt-10 flex flex-wrap justify-between gap-x-8 gap-y-1 border-t border-[#444346] py-6 text-base">
