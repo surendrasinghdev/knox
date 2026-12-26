@@ -1,0 +1,6 @@
+:HL["/knox/_next/static/chunks/1wg4u1kfhkpdv.css","style"]
+:HL["/knox/_next/static/media/figtree-s.p.44xuxjx07qeui.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/knox/_next/static/media/jost-s.p.1_w3km3z-9n7q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"blog","h":64,"c":"$Q2"}]]
+0:{"b":"o9p-oueP9xfjsi2UD_15f","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
