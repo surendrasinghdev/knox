@@ -3,10 +3,9 @@
 @theme {
   --font-sans: var(--font-figtree), system-ui, sans-serif;
   --font-disp: var(--font-jost), "Century Gothic", Futura, sans-serif;
-  /* org is the exact logo orange, for lines and marks. fire is the same hue, deep enough for white text (4.5:1). */
+  /* org is the exact logo orange, used everywhere. org-dark is only its hover state. */
   --color-org: #f7941e;
-  --color-fire: #c45500;
-  --color-fire-dark: #a34700;
+  --color-org-dark: #e67f08;
   --color-ink: #2a292b;
   --color-char: #343335;
   --color-mid: #5f5e62;

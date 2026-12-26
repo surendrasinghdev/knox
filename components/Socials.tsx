@@ -12,7 +12,7 @@ export function Socials({ className = "", item = "" }: { className?: string; ite
     <ul className={`flex gap-2 ${className}`}>
       {links.map((l) => (
         <li key={l.name}>
-          <a href={l.href} aria-label={l.name} title={l.name} className={`grid place-items-center rounded-full transition-colors hover:bg-fire hover:text-white ${item}`}>
+          <a href={l.href} aria-label={l.name} title={l.name} className={`grid place-items-center rounded-full transition-colors hover:bg-org hover:text-white ${item}`}>
             <svg viewBox="0 0 24 24" className="size-[46%] fill-current" aria-hidden="true"><path d={l.d} /></svg>
           </a>
         </li>

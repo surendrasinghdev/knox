@@ -22,7 +22,7 @@ export function Blog() {
                 <span className="text-base text-mid">{a.date}</span>
                 <span role="heading" aria-level={3} className={`mb-2.5 mt-1.5 font-disp font-semibold leading-[1.1] ${k ? "text-2xl/[1.1]" : "text-[1.75rem]/[1.1] md:text-[2.1rem]/[1.1]"}`}>{a.title}</span>
                 <span className="mb-4 text-[#48474b]">{a.intro}</span>
-                <span className="mt-auto flex items-center gap-1.5 font-semibold text-fire">Read, {a.min} min<Arrow /></span>
+                <span className="mt-auto flex items-center gap-1.5 font-bold underline decoration-org decoration-2 underline-offset-4">Read, {a.min} min<Arrow /></span>
               </span>
             </button>
           ))}
@@ -35,7 +35,7 @@ export function Blog() {
           <p className="text-mid">{p.date}, {p.min} min read</p>
           <h2 id="post-title" className="mb-5 mt-2 text-[clamp(1.9rem,4vw,2.7rem)]">{p.title}</h2>
           <div className="text-[1.08rem]/[1.7] [&_h3]:mb-2 [&_h3]:mt-7 [&_h3]:text-[1.4rem] [&_li]:mb-2 [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-5" dangerouslySetInnerHTML={{ __html: p.body }} />
-          <a href="#estimate" onClick={close} className={btn("fire", "mt-6")}>Request an estimate<Arrow /></a>
+          <a href="#estimate" onClick={close} className={btn("org", "mt-6")}>Request an estimate<Arrow /></a>
         </article>
       </dialog>
     </section>

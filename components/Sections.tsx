@@ -9,14 +9,14 @@ export function Hero() {
       <div className="hero-text relative z-10 xl:pb-24">
         <div className="relative">
           <p className="on-beam mb-4 flex items-center gap-3 md:mb-0">
-            <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-fire text-white"><ShieldCheck aria-hidden className="size-7" strokeWidth={1.8} /></span>
+            <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-org text-white"><ShieldCheck aria-hidden className="size-7" strokeWidth={1.8} /></span>
             <span className="leading-tight"><b className="block font-bold">Licensed, bonded &amp; insured</b><span className="text-base text-mid">Home remodeling in Knoxville, TN</span></span>
           </p>
           <h1 className="text-[clamp(2.5rem,4.4vw,3.9rem)] md:pt-[clamp(26px,3.2vw,44px)]">The house you have, made into the one you want.</h1>
         </div>
         <p className="mt-5 max-w-[33em] text-[1.14rem] text-mid">Kitchens, bathrooms, floors, decks and repairs of every size, from Alex and Ala Tomescu. Estimates are quick and free.</p>
         <p className="mt-7 flex flex-wrap gap-3">
-          <a href="#estimate" className={btn("fire", "max-md:flex-1")}>Request an estimate<Arrow /></a>
+          <a href="#estimate" className={btn("org", "max-md:flex-1")}>Request an estimate<Arrow /></a>
           <a href="#work" className={btn("line", "max-md:flex-1")}>See before &amp; after</a>
         </p>
       </div>
@@ -44,7 +44,7 @@ export function Trust() {
     <ul className="wrap mb-14 grid grid-cols-2 gap-x-6 gap-y-6 md:mb-20 xl:grid-cols-4">
       {facts.map(([Icon, title, text]) => (
         <li key={title} className="flex items-center gap-4 max-md:flex-col max-md:items-start max-md:gap-2.5">
-          <span className="grid size-[52px] shrink-0 place-items-center rounded-lg bg-[#fdeede] text-fire"><Icon aria-hidden className="size-6" /></span>
+          <span className="grid size-[52px] shrink-0 place-items-center rounded-lg bg-[#fdeede] text-org"><Icon aria-hidden className="size-6" /></span>
           <span className="leading-snug"><b className="block font-disp text-[1.18rem]/tight font-semibold">{title}</b><span className="text-base text-mid">{text}</span></span>
         </li>
       ))}

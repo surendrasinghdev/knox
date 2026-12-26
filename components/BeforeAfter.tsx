@@ -58,7 +58,7 @@ export function Compare({ id, label, before, after, size = [755, 755], intro, cl
       <img src={img(`ba-${id}-before.webp`)} width={size[0]} height={size[1]} alt={`Before: ${before}`} loading={intro ? undefined : "lazy"} />
       <img src={img(`ba-${id}-after.webp`)} width={size[0]} height={size[1]} alt={`After: ${after}`} loading={intro ? undefined : "lazy"} className="after" fetchPriority={intro ? "high" : undefined} />
       <span className={`${tag} left-6`}>Before</span><span className={`${tag} right-6`}>After</span>
-      <span className="grip" aria-hidden="true"><span className="knob grid size-14 place-items-center rounded-full border-4 border-white bg-fire text-white"><ChevronsLeftRight className="size-7" /></span></span>
+      <span className="grip" aria-hidden="true"><span className="knob grid size-14 place-items-center rounded-full border-4 border-white bg-org text-white"><ChevronsLeftRight className="size-7" /></span></span>
       <input ref={range} type="range" min={0} max={100} defaultValue={50} aria-label={`Compare before and after: ${label}`} onChange={(e) => { run.current++; set(+e.target.value); }} />
     </div>
   );

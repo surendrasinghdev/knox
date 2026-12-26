@@ -30,7 +30,7 @@ export function Services() {
           return (
             <button key={s} type="button" aria-pressed={on} onMouseEnter={() => hover(s)} onClick={(e) => press(s, e)}
               className={`font-disp font-medium transition-[color,padding,background-color] duration-200 max-md:min-h-12 max-md:shrink-0 max-md:rounded-lg max-md:border max-md:px-4 max-md:text-[1.1rem] md:border-b md:py-2.5 md:text-[clamp(1.2rem,1.8vw,1.5rem)] ${right ? "md:text-left xl:text-right" : "md:text-left"} ${on
-                ? `max-md:border-fire max-md:bg-fire max-md:text-white md:border-org md:text-org ${right ? "md:pl-3 xl:pl-0 xl:pr-3" : "md:pl-3"}`
+                ? `max-md:border-org max-md:bg-org max-md:font-bold max-md:text-white md:border-org md:text-org ${right ? "md:pl-3 xl:pl-0 xl:pr-3" : "md:pl-3"}`
                 : "border-[#6d6c70] text-[#dcdbde] hover:text-white md:border-[#58575a]"}`}>{n}</button>
           );
         })}
@@ -50,7 +50,7 @@ export function Services() {
               <h4 className="mb-2 text-[1.7rem]">{name}</h4>
               <p className="mb-3">{text}</p>
               <p className="mb-5 text-base text-mid">{included}</p>
-              <a href="#estimate" onClick={() => update({ service: name })} className={btn("fire", "w-full")}>Get an estimate<Arrow /></a>
+              <a href="#estimate" onClick={() => update({ service: name })} className={btn("org", "w-full")}>Get an estimate<Arrow /></a>
             </div>
           </div>
           {list("Exterior", exterior, true)}

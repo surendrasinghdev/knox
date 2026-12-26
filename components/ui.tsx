@@ -2,12 +2,12 @@ import { ArrowUpRight, ChevronDown, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 
 const tones = {
-  fire: "bg-fire text-white hover:bg-fire-dark",
+  org: "bg-org text-white hover:bg-org-dark",
   ink: "bg-ink text-white hover:bg-black",
   line: "bg-white text-ink ring-2 ring-inset ring-ink hover:bg-ink hover:text-white",
 };
 export const btn = (tone: keyof typeof tones, extra = "") =>
-  `group inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-lg px-6 font-semibold whitespace-nowrap transition-colors active:translate-y-px ${tones[tone]} ${extra}`;
+  `group inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-lg px-6 text-[1.1rem] font-bold whitespace-nowrap transition-colors active:translate-y-px ${tones[tone]} ${extra}`;
 
 export const Arrow = () => <ArrowUpRight aria-hidden className="size-5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />;
 
@@ -24,8 +24,8 @@ export function Head({ title, children, light }: { title: string; children?: Rea
 export function Field({ icon: Icon, label, error, select, id, children }: { icon: LucideIcon; label: string; error?: string; select?: boolean; id: string; children: ReactNode }) {
   return (
     <div>
-      <label htmlFor={id} className={`relative flex items-start gap-3 rounded-lg bg-pale px-4 py-2.5 ring-1 ring-inset transition-shadow focus-within:bg-white focus-within:ring-2 focus-within:ring-fire ${error ? "ring-2 ring-[#b3261e]" : "ring-[#c9c8cd] hover:ring-mid"}`}>
-        <Icon aria-hidden className="mt-3 size-5 shrink-0 text-fire" strokeWidth={1.9} />
+      <label htmlFor={id} className={`relative flex items-start gap-3 rounded-lg bg-pale px-4 py-2.5 ring-1 ring-inset transition-shadow focus-within:bg-white focus-within:ring-2 focus-within:ring-org ${error ? "ring-2 ring-[#b3261e]" : "ring-[#c9c8cd] hover:ring-mid"}`}>
+        <Icon aria-hidden className="mt-3 size-5 shrink-0 text-org" strokeWidth={1.9} />
         <span className="min-w-0 flex-1">
           <span className="block text-sm/5 font-medium text-mid">{label}</span>
           {children}

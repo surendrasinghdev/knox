@@ -34,8 +34,8 @@ export function Header() {
         <div className="ml-auto min-w-0 xl:ml-0 xl:flex-1 xl:border-x xl:border-line xl:px-6 2xl:px-8">
           <div className={`hidden items-center gap-7 overflow-hidden border-line transition-all duration-300 xl:flex ${stuck ? "h-0 opacity-0" : "h-[50px] border-b opacity-100"}`} inert={stuck}>
             <Socials item="size-8 bg-pale text-ink" />
-            <span className="ml-auto flex items-center gap-2 text-base"><MapPin aria-hidden className="size-[18px] text-fire" />Knoxville, TN</span>
-            <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 text-base hover:text-fire"><Mail aria-hidden className="size-[18px] text-fire" />{EMAIL}</a>
+            <span className="ml-auto flex items-center gap-2 text-base"><MapPin aria-hidden className="size-[18px] text-org" />Knoxville, TN</span>
+            <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 text-base hover:text-org"><Mail aria-hidden className="size-[18px] text-org" />{EMAIL}</a>
           </div>
           <div className="flex h-[70px] items-center justify-between gap-4">
             <nav id="nav" aria-label="Main" className={`${open ? "flex" : "hidden"} absolute inset-x-0 top-full flex-col bg-white px-[clamp(18px,4vw,48px)] pb-6 pt-2 shadow-[0_20px_30px_rgb(42_41_43/0.12)] xl:static xl:flex xl:flex-row xl:gap-4 xl:p-0 2xl:gap-6 xl:shadow-none`}>
@@ -48,7 +48,7 @@ export function Header() {
         </div>
 
         <a href={TEL} className="group flex shrink-0 items-center gap-3">
-          <span className="grid size-11 place-items-center rounded-lg bg-fire text-white transition-colors group-hover:bg-fire-dark xl:size-[52px]"><PhoneCall aria-hidden className="size-5 xl:size-6" /></span>
+          <span className="grid size-11 place-items-center rounded-lg bg-org text-white transition-colors group-hover:bg-org-dark xl:size-[52px]"><PhoneCall aria-hidden className="size-5 xl:size-6" /></span>
           <span className="sr-only leading-tight xl:not-sr-only"><span className="block text-[15px] text-mid">Call us today</span><b className="text-lg font-bold">{PHONE}</b></span>
         </a>
         <button type="button" aria-expanded={open} aria-controls="nav" aria-label="Menu" onClick={() => setOpen(!open)} className="-mr-2 grid size-12 place-content-center gap-2 xl:hidden">

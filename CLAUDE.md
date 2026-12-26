@@ -6,7 +6,7 @@ Next.js (static export) + Tailwind CSS + TypeScript. Always use the latest stabl
 - Text, reviews and contact details live in `lib/data.ts`; photos in `public/img`. Use only the client's own photos and facts.
 
 ## Design preferences from the owner
-- Text and icons on orange are always white. Use `fire` (#c45500) as the fill; `org` (#f7941e, the logo orange) is for lines and marks only, since white on it is unreadable.
+- The only orange is the logo orange, `org` (#f7941e), for buttons, backgrounds, icons and lines. Text and icons on it are always white; the owner chose this over a darker shade. Keep that text bold and large, since contrast is low. Never set small orange text on white.
 - Selects never use the browser arrow: use `Field select`, which keeps space to the right of the chevron.
 - Form fields, contact details and social links carry icons. Social links are icons, not text lists.
 - Header always has a quote button next to the phone number, and a sticky estimate button stays on screen.

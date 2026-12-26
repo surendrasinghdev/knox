@@ -14,7 +14,7 @@ export function Reviews() {
   useEffect(() => { check(); addEventListener("resize", check); return () => removeEventListener("resize", check); }, [check]);
   const slide = (d: number) => rail.current?.scrollBy({ left: d * ((rail.current.firstElementChild as HTMLElement).offsetWidth + 20), behavior: "smooth" });
   const arrow = "grid size-[52px] place-items-center rounded-full ring-2 ring-inset ring-ink transition-colors hover:bg-ink hover:text-white disabled:pointer-events-none disabled:opacity-30";
-  const link = "underline underline-offset-4 hover:text-fire";
+  const link = "underline underline-offset-4 hover:text-org";
   return (
     <section id="reviews" className="section-y">
       <div className="wrap"><Head title="What neighbors say about Alex">
