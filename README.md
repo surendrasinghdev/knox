@@ -1,5 +1,10 @@
 # Knox Home Remodeling: website redesign
 
-Static home page (HTML, CSS, JS, no build step). Open `index.html` or serve the folder.
+Next.js + Tailwind CSS, exported as a static site.
 
-Photos, reviews and business details come from knoxhomeremodeling.com. The page carries a `noindex` tag while it is a preview; remove it at launch.
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` writes the site to `out/`; that folder is published on the `gh-pages` branch. The preview is served from `/knox`. For the real domain, build with `NEXT_PUBLIC_BASE_PATH=""` and remove `robots` in `app/layout.tsx`.
