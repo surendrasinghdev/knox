@@ -1,8 +1,9 @@
+import Link from "next/link";
 import { ArrowUpRight, FileText, Mail, MapPin, Phone } from "lucide-react";
-import { EMAIL, MAPS_URL, MAP_EMBED, PHONE, TEL, img } from "@/lib/data";
+import { EMAIL, MAPS_URL, MAP_EMBED, PHONE, TEL, img, nav } from "@/lib/data";
 import { Socials } from "./Socials";
 
-const explore = [["#services", "Services"], ["#work", "Before & after"], ["#about", "About"], ["#gallery", "Gallery"], ["#blog", "Blog"]];
+const explore = nav.slice(0, 5);
 
 export function Footer() {
   const link = "flex w-fit items-center gap-3 py-1.5 transition-colors hover:text-org";
@@ -15,7 +16,7 @@ export function Footer() {
             <p className="max-w-[24em]">Home remodeling, repair and painting across the Knoxville area. Licensed, bonded and insured.</p>
             <Socials className="mt-6" item="size-11 bg-[#39383b] text-white" />
           </div>
-          <div><h3 className="mb-2.5 text-xl text-white">Explore</h3>{explore.map(([h, t]) => <a key={h} href={h} className={link}>{t}</a>)}</div>
+          <div><h3 className="mb-2.5 text-xl text-white">Explore</h3>{explore.map(([h, t]) => <Link key={h} href={h} className={link}>{t}</Link>)}</div>
           <div><h3 className="mb-2.5 text-xl text-white">Contact</h3>
             <a href={TEL} className={link}><Phone aria-hidden className={icon} />{PHONE}</a>
             <a href={`mailto:${EMAIL}`} className={`${link} text-base`}><Mail aria-hidden className={icon} />{EMAIL}</a>

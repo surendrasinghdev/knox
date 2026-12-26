@@ -1,7 +1,7 @@
 "use client";
 import { ChevronsLeftRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState, type PointerEvent } from "react";
-import { img, projects } from "@/lib/data";
+import { img, projects, type Pair } from "@/lib/data";
 
 type Props = { id: string; label: string; before: string; after: string; size?: [number, number]; intro?: boolean; className?: string; tagClass?: string };
 
@@ -64,10 +64,19 @@ export function Compare({ id, label, before, after, size = [755, 755], intro, cl
   );
 }
 
+export function PairCard({ pair: p }: { pair: Pair }) {
+  return (
+    <figure>
+      <Compare id={p.id} label={p.name} before={p.before} after={p.after} className="aspect-square rounded-xl" />
+      <figcaption className="mt-3.5"><b className="block font-disp text-[1.3rem]/tight font-semibold">{p.name}</b><span className="text-mid">{p.text}</span></figcaption>
+    </figure>
+  );
+}
+
 export function BeforeAfterGallery() {
   const [i, setI] = useState(0);
   const stage = useRef<HTMLDivElement>(null);
-  const [id, name, , before, after] = projects[i];
+  const { id, name, before, after } = projects[i];
 
   const pick = (n: number) => {
     setI(n);
@@ -82,7 +91,7 @@ export function BeforeAfterGallery() {
         <div><h2>Same spot, before and after</h2>
           <p className="mt-4 text-[1.14rem] text-mid">Drag the handle. Every photo here is from a real Knox Home Remodeling job.</p></div>
         <div role="group" aria-label="Projects" className="border-t border-line max-md:order-3 md:mt-6">
-          {projects.map(([pid, n, t], k) => (
+          {projects.map(({ id: pid, name: n, text: t }, k) => (
             <button key={pid} type="button" aria-pressed={k === i} onClick={() => pick(k)} className="group grid w-full grid-cols-[62px_1fr] items-center gap-4 border-b border-line py-2.5 text-left">
               <img src={img(`ba-${pid}-after.webp`)} alt="" loading="lazy" className={`h-[54px] w-[62px] rounded object-cover outline-3 transition-[outline-color] ${k === i ? "outline-org" : "outline-transparent"}`} />
               <span><b className="block font-disp text-[1.18rem]/tight font-semibold decoration-org decoration-2 underline-offset-4 group-hover:underline">{n}</b><span className="block text-base/snug text-mid">{t}</span></span>

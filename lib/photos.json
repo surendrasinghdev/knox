@@ -1,0 +1,616 @@
+{
+ "kitchen": [
+  {
+   "src": "p-187",
+   "w": 720,
+   "h": 825,
+   "caption": "Gray shaker cabinets and subway tile"
+  },
+  {
+   "src": "p-193",
+   "w": 900,
+   "h": 936,
+   "caption": "Dark cabinets with arabesque tile"
+  },
+  {
+   "src": "p-196",
+   "w": 720,
+   "h": 825,
+   "caption": "Cabinets, counters and backsplash"
+  },
+  {
+   "src": "p-99",
+   "w": 720,
+   "h": 864,
+   "caption": "Open kitchen and new floor"
+  },
+  {
+   "src": "p-191",
+   "w": 720,
+   "h": 825,
+   "caption": "Black countertop, white tile"
+  },
+  {
+   "src": "p-181",
+   "w": 720,
+   "h": 825,
+   "caption": "White cabinets and black range"
+  },
+  {
+   "src": "p-195",
+   "w": 720,
+   "h": 825,
+   "caption": "Refreshed counters and sink"
+  },
+  {
+   "src": "p-262",
+   "w": 763,
+   "h": 774,
+   "caption": "Glass tile backsplash"
+  }
+ ],
+ "bathroom": [
+  {
+   "src": "p-4",
+   "w": 720,
+   "h": 825,
+   "caption": "Freestanding tub and glass shower"
+  },
+  {
+   "src": "p-8",
+   "w": 718,
+   "h": 844,
+   "caption": "Double vanity with round mirrors"
+  },
+  {
+   "src": "p-11",
+   "w": 720,
+   "h": 844,
+   "caption": "Walk-in shower with mosaic niche"
+  },
+  {
+   "src": "p-2",
+   "w": 720,
+   "h": 854,
+   "caption": "Vanity and tiled shower"
+  },
+  {
+   "src": "p-1",
+   "w": 720,
+   "h": 864,
+   "caption": "White tile and gray floor"
+  },
+  {
+   "src": "p-12",
+   "w": 720,
+   "h": 883,
+   "caption": "Gray tiled shower"
+  }
+ ],
+ "flooring": [
+  {
+   "src": "p-91",
+   "w": 768,
+   "h": 825,
+   "caption": "Wood stair treads"
+  },
+  {
+   "src": "p-134",
+   "w": 720,
+   "h": 825,
+   "caption": "Wood-look planks through to the kitchen"
+  },
+  {
+   "src": "p-126",
+   "w": 680,
+   "h": 828,
+   "caption": "Hardwood beside a stone fireplace"
+  },
+  {
+   "src": "p-124",
+   "w": 720,
+   "h": 825,
+   "caption": "Dark plank floor and stairs"
+  },
+  {
+   "src": "p-135",
+   "w": 768,
+   "h": 825,
+   "caption": "Rich brown stair treads"
+  },
+  {
+   "src": "p-98",
+   "w": 720,
+   "h": 864,
+   "caption": "Living room hardwood"
+  },
+  {
+   "src": "p-113",
+   "w": 663,
+   "h": 810,
+   "caption": "Bedroom in dark planks"
+  },
+  {
+   "src": "p-103",
+   "w": 900,
+   "h": 1080,
+   "caption": "Light wood staircase"
+  }
+ ],
+ "tiling": [
+  {
+   "src": "p-260",
+   "w": 900,
+   "h": 1056,
+   "caption": "Two-story stone fireplace"
+  },
+  {
+   "src": "p-261",
+   "w": 675,
+   "h": 774,
+   "caption": "Tiled breakfast bar"
+  },
+  {
+   "src": "p-267",
+   "w": 700,
+   "h": 691,
+   "caption": "Stacked stone fireplace"
+  },
+  {
+   "src": "p-258",
+   "w": 740,
+   "h": 860,
+   "caption": "Tub surround"
+  },
+  {
+   "src": "p-5",
+   "w": 720,
+   "h": 864,
+   "caption": "Large-format shower tile"
+  },
+  {
+   "src": "p-272",
+   "w": 720,
+   "h": 835,
+   "caption": "Gray floor tile"
+  }
+ ],
+ "carpentry": [
+  {
+   "src": "p-20",
+   "w": 900,
+   "h": 1032,
+   "caption": "Mudroom built-ins"
+  },
+  {
+   "src": "p-27",
+   "w": 900,
+   "h": 1056,
+   "caption": "Handmade stair gate"
+  },
+  {
+   "src": "p-18",
+   "w": 900,
+   "h": 594,
+   "caption": "New balcony railing"
+  },
+  {
+   "src": "p-25",
+   "w": 900,
+   "h": 742,
+   "caption": "Backyard shed"
+  },
+  {
+   "src": "p-16",
+   "w": 750,
+   "h": 1000,
+   "caption": "Garage cabinets and bench"
+  },
+  {
+   "src": "p-24",
+   "w": 900,
+   "h": 1056,
+   "caption": "Pantry shelving"
+  },
+  {
+   "src": "p-21",
+   "w": 900,
+   "h": 1200,
+   "caption": "Laundry cabinets"
+  },
+  {
+   "src": "p-28",
+   "w": 750,
+   "h": 900,
+   "caption": "Rebuilt staircase"
+  }
+ ],
+ "drywall": [
+  {
+   "src": "p-64",
+   "w": 720,
+   "h": 825,
+   "caption": "Smooth walls and new trim"
+  },
+  {
+   "src": "p-66",
+   "w": 720,
+   "h": 854,
+   "caption": "Repaired ceiling"
+  },
+  {
+   "src": "p-58",
+   "w": 720,
+   "h": 825,
+   "caption": "Finished bonus room"
+  },
+  {
+   "src": "p-60",
+   "w": 720,
+   "h": 825,
+   "caption": "Finished bedroom"
+  },
+  {
+   "src": "p-63",
+   "w": 720,
+   "h": 864,
+   "caption": "Fresh walls and floor"
+  }
+ ],
+ "plumbing": [
+  {
+   "src": "p-257",
+   "w": 750,
+   "h": 860,
+   "caption": "Shower fixture installed"
+  },
+  {
+   "src": "p-11",
+   "w": 720,
+   "h": 844,
+   "caption": "Matte black shower set"
+  },
+  {
+   "src": "p-8",
+   "w": 718,
+   "h": 844,
+   "caption": "Vanity faucets"
+  },
+  {
+   "src": "p-187",
+   "w": 720,
+   "h": 825,
+   "caption": "Kitchen sink and faucet"
+  }
+ ],
+ "windows-doors": [
+  {
+   "src": "p-299",
+   "w": 900,
+   "h": 1200,
+   "caption": "Arched wood entry door"
+  },
+  {
+   "src": "p-307",
+   "w": 720,
+   "h": 844,
+   "caption": "White door with half glass"
+  },
+  {
+   "src": "p-280",
+   "w": 720,
+   "h": 835,
+   "caption": "Craftsman front door"
+  },
+  {
+   "src": "p-282",
+   "w": 750,
+   "h": 880,
+   "caption": "White front door"
+  },
+  {
+   "src": "p-275",
+   "w": 900,
+   "h": 580,
+   "caption": "Double barn doors"
+  },
+  {
+   "src": "p-273",
+   "w": 720,
+   "h": 768,
+   "caption": "French doors"
+  },
+  {
+   "src": "p-305",
+   "w": 720,
+   "h": 806,
+   "caption": "Entry door from inside"
+  },
+  {
+   "src": "p-302",
+   "w": 900,
+   "h": 888,
+   "caption": "Navy front door"
+  },
+  {
+   "src": "p-290",
+   "w": 900,
+   "h": 973,
+   "caption": "New windows and deck"
+  },
+  {
+   "src": "p-297",
+   "w": 900,
+   "h": 1105,
+   "caption": "Dog door, approved"
+  }
+ ],
+ "deck": [
+  {
+   "src": "p-37",
+   "w": 720,
+   "h": 825,
+   "caption": "Deck stairs"
+  },
+  {
+   "src": "p-39",
+   "w": 900,
+   "h": 580,
+   "caption": "Porch steps and railings"
+  },
+  {
+   "src": "p-46",
+   "w": 750,
+   "h": 1000,
+   "caption": "Long covered deck"
+  },
+  {
+   "src": "p-41",
+   "w": 750,
+   "h": 1000,
+   "caption": "Repaired stair railing"
+  },
+  {
+   "src": "p-30",
+   "w": 720,
+   "h": 844,
+   "caption": "Painted deck stairs"
+  },
+  {
+   "src": "p-55",
+   "w": 825,
+   "h": 1100,
+   "caption": "Stained railing"
+  },
+  {
+   "src": "p-47",
+   "w": 825,
+   "h": 957,
+   "caption": "Red deck and pergola"
+  }
+ ],
+ "patio-cover": [
+  {
+   "src": "p-218",
+   "w": 750,
+   "h": 1000,
+   "caption": "Covered porch by the pool"
+  },
+  {
+   "src": "p-222",
+   "w": 900,
+   "h": 1056,
+   "caption": "Finished porch ceiling"
+  },
+  {
+   "src": "p-219",
+   "w": 750,
+   "h": 1000,
+   "caption": "Porch with roll-down shade"
+  },
+  {
+   "src": "p-217",
+   "w": 900,
+   "h": 1080,
+   "caption": "White beadboard ceiling"
+  }
+ ],
+ "painting": [
+  {
+   "src": "p-169",
+   "w": 900,
+   "h": 675,
+   "caption": "Great room in turquoise"
+  },
+  {
+   "src": "p-159",
+   "w": 900,
+   "h": 675,
+   "caption": "Staircase wall in turquoise"
+  },
+  {
+   "src": "p-69",
+   "w": 720,
+   "h": 825,
+   "caption": "Bright blue exterior"
+  },
+  {
+   "src": "p-165",
+   "w": 900,
+   "h": 675,
+   "caption": "Green fireplace wall"
+  },
+  {
+   "src": "p-152",
+   "w": 750,
+   "h": 1000,
+   "caption": "Yellow living room"
+  },
+  {
+   "src": "p-149",
+   "w": 900,
+   "h": 675,
+   "caption": "Blue living room"
+  },
+  {
+   "src": "p-161",
+   "w": 900,
+   "h": 1055,
+   "caption": "Black and white staircase"
+  },
+  {
+   "src": "p-71",
+   "w": 720,
+   "h": 825,
+   "caption": "Blue siding, white trim"
+  },
+  {
+   "src": "p-176",
+   "w": 750,
+   "h": 1000,
+   "caption": "Purple dining room"
+  }
+ ],
+ "fencing": [
+  {
+   "src": "p-80",
+   "w": 900,
+   "h": 594,
+   "caption": "White vinyl privacy fence"
+  },
+  {
+   "src": "p-77",
+   "w": 600,
+   "h": 672,
+   "caption": "Cedar-tone fence and gate"
+  },
+  {
+   "src": "p-81",
+   "w": 900,
+   "h": 609,
+   "caption": "Fence above a retaining wall"
+  },
+  {
+   "src": "p-82",
+   "w": 600,
+   "h": 696,
+   "caption": "Double gate"
+  },
+  {
+   "src": "p-75",
+   "w": 900,
+   "h": 579,
+   "caption": "Vinyl fence with gate"
+  }
+ ],
+ "power-washing": [
+  {
+   "src": "p-227",
+   "w": 718,
+   "h": 844,
+   "caption": "Clean paver walkway"
+  },
+  {
+   "src": "p-226",
+   "w": 719,
+   "h": 710,
+   "caption": "Garden bridge, washed"
+  },
+  {
+   "src": "p-232",
+   "w": 900,
+   "h": 539,
+   "caption": "Pool patio"
+  },
+  {
+   "src": "p-231",
+   "w": 720,
+   "h": 825,
+   "caption": "Stone path"
+  },
+  {
+   "src": "p-224",
+   "w": 719,
+   "h": 787,
+   "caption": "Creek bridge"
+  }
+ ],
+ "gutters": [
+  {
+   "src": "p-145",
+   "w": 600,
+   "h": 688,
+   "caption": "Gutter cleared to the metal"
+  }
+ ],
+ "repairs": [
+  {
+   "src": "p-254",
+   "w": 675,
+   "h": 774,
+   "caption": "Rebuilt chimney chase"
+  },
+  {
+   "src": "p-247",
+   "w": 900,
+   "h": 572,
+   "caption": "Repaired brick chimney"
+  },
+  {
+   "src": "p-244",
+   "w": 844,
+   "h": 792,
+   "caption": "New chimney crown"
+  },
+  {
+   "src": "p-255",
+   "w": 900,
+   "h": 1032,
+   "caption": "Fireplace surround"
+  },
+  {
+   "src": "p-250",
+   "w": 675,
+   "h": 810,
+   "caption": "New flue enclosure"
+  },
+  {
+   "src": "p-243",
+   "w": 675,
+   "h": 810,
+   "caption": "Chimney siding"
+  },
+  {
+   "src": "p-240",
+   "w": 675,
+   "h": 792,
+   "caption": "Door frame repair"
+  }
+ ],
+ "odd-jobs": [
+  {
+   "src": "p-297",
+   "w": 900,
+   "h": 1105,
+   "caption": "Dog door"
+  },
+  {
+   "src": "p-204",
+   "w": 600,
+   "h": 800,
+   "caption": "Patio drain"
+  },
+  {
+   "src": "p-205",
+   "w": 750,
+   "h": 860,
+   "caption": "New door trim"
+  },
+  {
+   "src": "p-210",
+   "w": 750,
+   "h": 880,
+   "caption": "Door frame, repaired"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useRef, useState, type MouseEvent } from "react";
 import { exterior, img, interior, services, type Service } from "@/lib/data";
 import { useEstimate } from "./Estimate";
@@ -51,6 +52,7 @@ export function Services() {
               <p className="mb-3">{text}</p>
               <p className="mb-5 text-base text-mid">{included}</p>
               <a href="#estimate" onClick={() => update({ service: name })} className={btn("org", "w-full")}>Get an estimate<Arrow /></a>
+              <Link href={`/services/${id}/`} className="mt-3 flex min-h-11 items-center justify-center font-bold underline decoration-org decoration-2 underline-offset-4">See {name.toLowerCase()} work</Link>
             </div>
           </div>
           {list("Exterior", exterior, true)}

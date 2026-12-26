@@ -45,6 +45,7 @@
 
   /* Hero: the logo's roofline runs over the headline and becomes the photo's roof. */
   .hero { --w: min(46vw, 580px, calc((100svh - 236px) * 0.857)); display: grid; grid-template-columns: 1fr var(--w); gap: clamp(24px, 4vw, 64px); }
+  .hero-sm { --w: min(42vw, 500px, calc((100svh - 190px) * 0.857)); }
   .hero-text { padding-top: calc(var(--w) * 0.22); }
   .on-beam { position: absolute; bottom: calc(100% + 17px); }
   .house { position: relative; aspect-ratio: 600 / 700; }
@@ -59,7 +60,7 @@
   .no-bar::-webkit-scrollbar { display: none; }
 
   @media (max-width: 767px) {
-    .hero { --w: 100%; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .hero, .hero-sm { --w: 100%; grid-template-columns: minmax(0, 1fr); gap: 16px; }
     .hero-text { padding-top: 0; }
     .on-beam { position: static; }
     .house { aspect-ratio: 600 / 660; }

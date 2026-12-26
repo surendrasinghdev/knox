@@ -1,8 +1,9 @@
 "use client";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { MAPS_URL, reviews } from "@/lib/data";
-import { Head } from "./ui";
+import { reviews } from "@/lib/data";
+import { Arrow, Head, btn } from "./ui";
 
 export function Reviews() {
   const rail = useRef<HTMLDivElement>(null);
@@ -14,7 +15,6 @@ export function Reviews() {
   useEffect(() => { check(); addEventListener("resize", check); return () => removeEventListener("resize", check); }, [check]);
   const slide = (d: number) => rail.current?.scrollBy({ left: d * ((rail.current.firstElementChild as HTMLElement).offsetWidth + 20), behavior: "smooth" });
   const arrow = "grid size-[52px] place-items-center rounded-full ring-2 ring-inset ring-ink transition-colors hover:bg-ink hover:text-white disabled:pointer-events-none disabled:opacity-30";
-  const link = "underline underline-offset-4 hover:text-org";
   return (
     <section id="reviews" className="section-y">
       <div className="wrap"><Head title="What neighbors say about Alex">
@@ -32,7 +32,7 @@ export function Reviews() {
           </figure>
         ))}
       </div>
-      <p className="wrap mt-6 text-mid">Read more on <a className={link} href="https://www.facebook.com/pg/knoxhomeremodeling/reviews/">Facebook</a>, <a className={link} href={MAPS_URL}>Google</a> or <a className={link} href="https://www.yelp.com/biz/-HwO19LjEBRReJhj4TDUrg">Yelp</a>.</p>
+      <p className="wrap mt-8"><Link href="/reviews/" className={btn("line")}>Read all reviews<Arrow /></Link></p>
     </section>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 import { Mail, MapPin, MessageSquareText, Phone, User, Wrench } from "lucide-react";
-import { createContext, useContext, useState, type FormEvent, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { EMAIL, PHONE, TEL, img, services } from "@/lib/data";
 import { Arrow, Field, btn, control } from "./ui";
 
@@ -14,6 +14,13 @@ export const useEstimate = () => useContext(Ctx);
 export function EstimateProvider({ children }: { children: ReactNode }) {
   const [form, setForm] = useState(blank);
   return <Ctx value={{ form, update: (p) => setForm((f) => ({ ...f, ...p })) }}>{children}</Ctx>;
+}
+
+/** Picks the service in the form when someone opens that service's page. */
+export function Prefill({ service }: { service: string }) {
+  const { update } = useEstimate();
+  useEffect(() => update({ service }), [service]); // eslint-disable-line react-hooks/exhaustive-deps
+  return null;
 }
 
 const Options = ({ empty }: { empty: string }) => <><option value="">{empty}</option>{services.map((s) => <option key={s[0]}>{s[1]}</option>)}</>;
@@ -46,7 +53,7 @@ const rules: Partial<Record<Key, (v: string) => string>> = {
   email: (v) => (!v || /^\S+@\S+\.\S+$/.test(v) ? "" : "This email looks incomplete. Check for an @ and a domain."),
 };
 
-export function EstimateSection() {
+export function EstimateForm({ className = "" }: { className?: string }) {
   const { form, update } = useEstimate();
   const [tried, setTried] = useState(false);
   const [sent, setSent] = useState(false);
@@ -66,6 +73,23 @@ export function EstimateSection() {
   };
 
   return (
+    <form noValidate onSubmit={submit} className={`grid content-start gap-4 rounded-2xl bg-white p-5 text-ink md:p-9 ${className}`}>
+      <h3 className="mb-1 text-[1.7rem]">Request an estimate</h3>
+      <div className="grid gap-4 xl:grid-cols-2">
+        <Field id="f-name" icon={User} label="Name" error={err("name")}><input {...bind("name")} autoComplete="name" placeholder="Your name" className={control} /></Field>
+        <Field id="f-phone" icon={Phone} label="Phone" error={err("phone")}><input {...bind("phone")} type="tel" autoComplete="tel" placeholder="865-000-0000" className={control} /></Field>
+      </div>
+      <Field id="f-email" icon={Mail} label="Email (optional)" error={err("email")}><input {...bind("email")} type="email" autoComplete="email" placeholder="you@example.com" className={control} /></Field>
+      <Field id="f-service" icon={Wrench} label="Service" select><select {...bind("service")} className={`${control} cursor-pointer pr-8`}><Options empty="Not sure yet" /></select></Field>
+      <Field id="f-message" icon={MessageSquareText} label="What would you like done?"><textarea {...bind("message")} rows={4} placeholder="Room size, what’s there now, when you’d like to start" className={`${control} resize-y`} /></Field>
+      <button className={btn("org", "min-h-[60px] text-xl")}>Request my estimate<Arrow /></button>
+      <p role="status" className="empty:hidden">{sent && `Your email app should open with the request filled in. Press send there. If nothing opened, call ${PHONE}.`}</p>
+    </form>
+  );
+}
+
+export function EstimateSection() {
+  return (
     <section id="estimate" className="section-y bg-org text-white">
       <div className="wrap grid gap-9 md:grid-cols-[1fr_1.1fr] md:gap-[clamp(28px,5vw,80px)]">
         <div className="flex flex-col" data-rv>
@@ -76,18 +100,7 @@ export function EstimateSection() {
           <p className="mt-2 flex items-center gap-3 text-[1.2rem] font-bold"><MapPin aria-hidden className="size-5" />Knoxville, TN and nearby</p>
           <img src={img("van.webp")} width={1100} height={1467} loading="lazy" alt="The Knox Home Remodeling van parked under the Sunsphere in Knoxville" className="mt-7 h-[260px] w-full flex-[1_1_260px] rounded-xl object-cover object-[50%_92%]" />
         </div>
-        <form noValidate onSubmit={submit} data-rv className="grid content-start gap-4 rounded-2xl bg-white p-5 text-ink md:p-9">
-          <h3 className="mb-1 text-[1.7rem]">Request an estimate</h3>
-          <div className="grid gap-4 xl:grid-cols-2">
-            <Field id="f-name" icon={User} label="Name" error={err("name")}><input {...bind("name")} autoComplete="name" placeholder="Your name" className={control} /></Field>
-            <Field id="f-phone" icon={Phone} label="Phone" error={err("phone")}><input {...bind("phone")} type="tel" autoComplete="tel" placeholder="865-000-0000" className={control} /></Field>
-          </div>
-          <Field id="f-email" icon={Mail} label="Email (optional)" error={err("email")}><input {...bind("email")} type="email" autoComplete="email" placeholder="you@example.com" className={control} /></Field>
-          <Field id="f-service" icon={Wrench} label="Service" select><select {...bind("service")} className={`${control} cursor-pointer pr-8`}><Options empty="Not sure yet" /></select></Field>
-          <Field id="f-message" icon={MessageSquareText} label="What would you like done?"><textarea {...bind("message")} rows={4} placeholder="Room size, what’s there now, when you’d like to start" className={`${control} resize-y`} /></Field>
-          <button className={btn("org", "min-h-[60px] text-xl")}>Request my estimate<Arrow /></button>
-          <p role="status" className="empty:hidden">{sent && `Your email app should open with the request filled in. Press send there. If nothing opened, call ${PHONE}.`}</p>
-        </form>
+        <EstimateForm />
       </div>
     </section>
   );
